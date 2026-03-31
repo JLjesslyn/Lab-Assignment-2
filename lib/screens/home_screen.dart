@@ -176,7 +176,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('FairPoint'),
+        title: const Text('Fair Attendance Tracker'),
         actions: [
           IconButton(
             icon: const Icon(Icons.refresh),
