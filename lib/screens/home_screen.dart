@@ -47,13 +47,6 @@ class _HomeScreenState extends State<HomeScreen> {
       coordinates: LatLng(1.5336, 103.6819),
       radiusInMeters: 300,
     ),
-    Fair(
-      name: 'Job Fair 2026',
-      locationName: 'Taman Dato Chellam',
-      points: 1000,
-      coordinates: LatLng(1.5772, 103.8172),
-      radiusInMeters: 300,
-    ),
   ];
 
   Position? currentPosition;
